@@ -1,5 +1,5 @@
 // src/minikit/minikitConfig.ts
-const ROOT_URL = process.env.NEXT_PUBLIC_NEXT_URL || 'http://localhost:3000';
+const ROOT_URL = process.env.NEXT_PUBLIC_NEXT_URL || 'https://piko-omega.vercel.app/';
 
 export const minikitConfig = {
   accountAssociation: {
@@ -9,8 +9,8 @@ export const minikitConfig = {
   },
   miniapp: {
     version: '1',
-    name: 'Cubey',
-    subtitle: 'AI Ad Runner',
+    name: 'Piko',
+    subtitle: 'Runner',
     description: 'Runner game with wallet sign-in',
     screenshotUrls: [`${ROOT_URL}/screenshot-portrait.png`],
     iconUrl: `${ROOT_URL}/favicon.ico`,
